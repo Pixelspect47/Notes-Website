@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Notes</title>
+  <meta name="description" content="A beautiful and modern notes application">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1 class="gradient-text">Premium Notes</h1>
+      <p>Capture your thoughts with absolute clarity.</p>
+      
+      <!-- Add Note Button (Triggers Modal) -->
+      <button id="open-add-modal-btn" class="primary-btn fab-btn">
+        <span class="icon">+</span> Create Note
+      </button>
+    </header>
+
+    <main>
+      <!-- Modal Overlay -->
+      <div id="note-modal-overlay" class="modal-overlay hidden">
+        <div class="glass-card modal-content" id="note-modal">
+          <button id="close-modal-btn" class="close-btn">&times;</button>
+          <h2 id="modal-title" class="modal-title">Add New Note</h2>
+          <form id="note-form">
+            <input type="text" id="note-title" placeholder="Note Title" required autocomplete="off">
+            <textarea id="note-content" placeholder="What's on your mind?" required></textarea>
+            <button type="submit" class="primary-btn full-width">
+              <span>Save Note</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Notes Layout -->
+      <section class="notes-grid" id="notes-container">
+        <!-- Notes will be injected here via JS -->
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
