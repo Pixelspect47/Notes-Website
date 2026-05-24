@@ -50,6 +50,3 @@ The backend exposes the following RESTful API endpoints at `http://localhost:500
 - `POST /api/notes` - Creates a new note.
 - `PUT /api/notes/:id` - Updates a note by ID.
 - `DELETE /api/notes/:id` - Deletes a note by ID.
-
-## License
-ISC
